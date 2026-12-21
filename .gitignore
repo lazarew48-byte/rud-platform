@@ -1,0 +1,36 @@
+# ===== ПРИВАТНОЕ: никогда не коммитить =====
+# память Анимы (личные факты и сны!)
+core/pet_memory.json
+core/pet_memory_vec.json
+core/pet_memory_cascade_backup.json
+core/pet_memory*.bak
+core/rag_index.json
+core/agent_log.jsonl
+core/agent_tasks/
+core/vosk_model/
+core/illustrations/
+core/*.bak
+*.azet
+
+# рабочая папка агента
+agent_workspace/
+
+# ===== локальные секреты и настройки =====
+.env
+*.token
+
+# ===== пользовательские файлы =====
+downloads/
+*.log
+/тесты/
+/черновики/
+
+# ===== служебное =====
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
